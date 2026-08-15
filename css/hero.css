@@ -24,7 +24,6 @@
     font-family: "JetBrains Mono", monospace;
 }
 
-/* TODO: INSTEAD OF REM, USE VW ON .HERO-TITLE H1 TO REDUCE BREAKPOINTS */
 
 .hero-title h1 {
     letter-spacing: -7%;
@@ -35,7 +34,7 @@
 }
 
 .hero-title h2 {
-    font-size: 7em;
+    font-size: 7rem;
     letter-spacing: 10.7%;
 }
 
@@ -122,9 +121,7 @@
 .hero-desc-text {
     font-family: "Space Grotesk", sans-serif;
     color: var(--hero-text);
-    /* width: 630px; */
     width: 75%;
-    /* TODO: Figure out why this is in a fixed size */
 }
 
 .hero-description span {
@@ -188,23 +185,22 @@
     }
 
     .hero-title h1 {
-        font-size: 17vw;
+        font-size: 17.5vw;
     }
 
     .hero-title h2 {
-        /* letter-spacing: 13%; */
         letter-spacing: normal;
-        font-size: 9vw;
+        font-size: 7vw;
     }
 }
 
 /*  ##########################
-            PC / LAPTOP
+        PC / LAPTOP
 ############################## */
 
 @media (max-width: 1350px) {
     .hero-title h2 {
-        font-size: 10vw;
+        font-size: 8vw;
     }
 }
 
@@ -300,6 +296,18 @@
     .hero{
         padding-inline: 20px;
     }
+
+    .hero-title h1{
+        font-size: 20vw;
+    }
+
+    .hero-desc-text h3{
+        font-size: 1.65rem;
+    }
+
+    .hero-desc-text p{
+        font-size: 1.1rem;
+    }
 }
 
 /*  ##########################
@@ -342,8 +350,6 @@
         gap: 8px;
         padding-block: 5px;
     }
-
-
 
 }
 
