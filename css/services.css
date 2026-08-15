@@ -1,0 +1,139 @@
+.services {
+    min-height: 100dvh;
+    min-width: 100%;
+    padding-inline: 250px;
+    padding-block: 50px;
+    display: flex;
+    flex-direction: column;
+    font-family: "Funnel Sans", sans-serif;
+    gap: 18px;
+}
+
+.services-intro {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.services-intro span {
+    color: var(--text-highlight);
+    font-weight: bold;
+}
+
+.services-intro p {
+    font-size: 18px;
+    color: var(--text);
+}
+
+.services-intro h2 {
+    color: var(--text);
+    font-size: 50px;
+    font-family: "Funnel Sans", sans-serif;
+    font-weight: 650;
+    text-align: justify;
+}
+
+
+.service-list {
+    width: 100%;
+    height: auto;
+    display: grid;
+    gap: 20px;
+}
+
+.service-tile {
+    width: 100%;
+    height: auto;
+    padding-block: 10px;
+    /* background-color: var(--tiles); */
+}
+
+.service-header {
+    width: 100%;
+    height: auto;
+    padding: 30px;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    gap: 30px;
+    cursor: pointer;
+}
+
+.service-tile h2 {
+    font-size: 37px;
+    text-align: center;
+}
+
+.service-tile p,
+.service-tile span {
+    align-self: center;
+    font-size: 25px;
+    color: var(--text-highlight);
+}
+
+.service-tile span::before {
+    content: "⤵︎";
+    color: var(--text-highlight);
+    display: flex;
+    justify-content: flex-end;
+}
+
+.expanded-content {
+    /* height: auto; */
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+
+    transition:
+        opacity 0.5s ease,
+        max-height 0.4s ease;
+
+    width: 100%;
+    grid-column: 1/-1;
+    display: grid;
+    gap: 18px;
+    padding-inline: 15px;
+}
+
+.img-frame {
+    height: 200px;
+    width: auto;
+}
+
+.img-frame img {
+    border-radius: 20px;
+}
+
+.content {
+    display: grid;
+    gap: 20px;
+}
+
+.content p {
+    color: var(--text);
+    font-size: 18px;
+}
+
+.content li {
+    list-style-type: none;
+    display: grid;
+    font-size: 18px;
+}
+
+
+.all-services {
+    width: 100%;
+    height: auto;
+    padding: 5px 10px;
+    text-align: center;
+    text-decoration: none;
+    color: var(--text);
+    font-weight: 550;
+    font-size: 17px;
+}
+
+
+/* clickables */
+.service-tile input[type="checkbox"]:checked~.expanded-content {
+    max-height: 500px;
+    opacity: 1;
+}

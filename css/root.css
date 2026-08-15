@@ -1,0 +1,16 @@
+:root {
+    --bg: #F9FAFB;
+    --tiles: #f3f3f3;
+    --primary: #0F172A;
+    --text: #1C1D1F;
+    --text-highlight: #2563EB;
+    --hero-text: #e5e5e5;
+    --hero-text-lowlight: #CBD5E1;
+
+    --hero-widget-darkest: #010610;
+    --hero-widget-darker: #051334;
+    --hero-widget-darky: #0A2869;
+    --hero-widget-dark: #1043B1;
+
+    --nav-text: #94A3B8;
+}   

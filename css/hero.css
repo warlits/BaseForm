@@ -1,0 +1,369 @@
+.hero {
+    background: var(--primary);
+    min-height: 93dvh;
+    min-width: 100%;
+    padding-inline: 200px;
+    padding-bottom: 105px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    gap: 50px;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-title {
+    height: auto;
+    padding-top: 10px;
+
+}
+
+.hero-title h1,
+.hero-title h2 {
+    color: var(--hero-text);
+    font-family: "JetBrains Mono", monospace;
+}
+
+/* TODO: INSTEAD OF REM, USE VW ON .HERO-TITLE H1 TO REDUCE BREAKPOINTS */
+
+.hero-title h1 {
+    letter-spacing: -7%;
+    font-size: 17rem;
+    line-height: .70;
+    padding-block: 5px;
+    overflow: hidden;
+}
+
+.hero-title h2 {
+    font-size: 7em;
+    letter-spacing: 10.7%;
+}
+
+.hero-info {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    color: var(--hero-text);
+}
+
+.client-widget {
+    width: 100%;
+    font-weight: 450;
+    letter-spacing: 7%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+
+.client-widget p {
+    font-family: "Space Grotesk", sans-serif;
+    font-size: .8rem;
+    letter-spacing: 10%;
+    filter: opacity(70%);
+}
+
+.widget {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    padding-block: 15px;
+    border-top: 1px var(--hero-widget-darky) solid;
+}
+
+.widget span {
+    border: 2px var(--primary) solid;
+    aspect-ratio: 1;
+    height: 40px;
+    width: auto;
+    background-color: var(--hero-widget-dark);
+    display: grid;
+    place-items: center;
+    border-radius: 50px;
+    list-style-type: none;
+    font-weight: 450;
+    filter: saturate(.9);
+}
+
+.widget span:not(:first-child):not(:last-child) {
+    margin-left: -10px;
+}
+
+.widget span:nth-child(1) {
+    background-color: var(--hero-widget-darky);
+}
+
+.widget span:nth-child(2) {
+    background-color: var(--hero-widget-darky);
+}
+
+.widget span:nth-child(3) {
+    background-color: var(--hero-widget-dark);
+
+}
+
+.widget-name {
+    padding-inline: 10px;
+}
+
+.widget p {
+    font-family: "JetBrains Mono" monospace;
+    font-size: 1rem;
+    filter: opacity(100);
+}
+
+.hero-description {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    padding-inline: 30px;
+    padding-top: 15px;
+    border-left: 1px var(--hero-widget-darky) solid;
+}
+
+.hero-desc-text {
+    font-family: "Space Grotesk", sans-serif;
+    color: var(--hero-text);
+    /* width: 630px; */
+    width: 75%;
+    /* TODO: Figure out why this is in a fixed size */
+}
+
+.hero-description span {
+    color: var(--hero-text-lowlight);
+}
+
+.hero-desc-text h3 {
+    font-size: 2rem;
+}
+
+.hero-desc-text p {
+    font-size: 1.4rem;
+    text-align: justify;
+}
+
+.cta-btns {
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+    align-items: center;
+}
+
+.cta-btn {
+    background-color: var(--text-highlight);
+    border: none;
+    padding: 10px 80px;
+    color: var(--hero-text);
+    font-family: "Space Grotesk", sans-serif;
+    font-weight: bold;
+    font-size: 1.2rem;
+    border-radius: 45px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+}
+
+.to-projects {
+    font-size: 1.1rem;
+    color: var(--hero-text);
+}
+
+.cta-btns a {
+    text-decoration: none;
+}
+
+.blob {
+    position: absolute;
+    right: 0;
+    top: 60px;
+    height: 1100px;
+    width: auto;
+}
+
+
+@media (max-width: 1590px) {
+    .hero {
+        padding: 0px 100px;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .hero-title h1 {
+        font-size: 17vw;
+    }
+
+    .hero-title h2 {
+        /* letter-spacing: 13%; */
+        letter-spacing: normal;
+        font-size: 9vw;
+    }
+}
+
+/*  ##########################
+            PC / LAPTOP
+############################## */
+
+@media (max-width: 1350px) {
+    .hero-title h2 {
+        font-size: 10vw;
+    }
+}
+
+@media (max-width: 1190px) {
+    .hero-info {
+        display: grid;
+        grid-template-columns: 3fr 1fr;
+    }
+
+    .hero-desc-text {
+        width: 90%;
+    }
+
+    .hero-desc-text h3 {
+        font-size: 2rem;
+    }
+
+    .hero-desc-text p {
+        font-size: 1.5rem;
+    }
+}
+
+@media (max-width: 1100px) {
+    .hero-info {
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "hero-description",
+            "client-widget";
+        ;
+        gap: 100px;
+    }
+
+}
+
+@media (max-width: 1075px) {
+    .hero {
+        padding: 0 80px;
+    }
+}
+
+@media (max-width: 978px) {
+    .hero-title h1 {
+        font-size: 18vw;
+    }
+}
+
+@media (max-width: 900px) {
+    .hero {
+        padding: 0 50px;
+    }
+
+}
+
+/*  ##########################
+            TABLET
+############################## */
+
+@media (max-width: 768px) {
+    .hero-description {
+        padding-inline: 20px;
+    }
+
+    .hero-desc-text h3{
+        font-size: 1.85rem;
+    }
+
+    .hero-desc-text p{
+        font-size: 1.2rem;
+    }
+
+}
+
+@media (max-width: 655px) {
+    .cta-btns {
+        flex-direction: column;
+        gap: 10px
+    }
+
+    .cta-btns .cta-btn {
+        padding-inline: 0;
+        width: 100%;
+    }
+
+    .to-projects {
+        padding-block: 10px;
+        color: var(--nav-text);
+        font-size: .9rem;
+    }
+}
+
+@media (max-width: 618px) {
+    .hero{
+        padding-inline: 20px;
+    }
+}
+
+/*  ##########################
+            PHONE
+############################## */
+
+@media (max-width: 480px) {
+    .hero {
+        min-width: 100%;
+        padding-inline: 15px;
+        gap: 60px;
+        padding-block: 60px;
+        padding-top: 120px;
+        display: flex;
+        justify-content: flex-start;
+    }
+
+    .hero-title {
+        padding-bottom: 0;
+        min-width: 100%;
+        line-height: .65;
+    }
+
+    .hero-title h1, .hero-title h2 {
+        line-height: .85;
+    }
+
+    .hero-info {
+        gap: 50px;
+    }
+
+    .hero-description {
+        padding-inline: 12px;
+    }
+
+    .hero-desc-text {
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+        padding-block: 5px;
+    }
+
+
+
+}
+
+@media(max-width: 393px) {
+    .hero {
+        display: flex;
+        justify-content: flex-start;
+        padding-block: 60px;
+    }
+
+    .hero-title h1{
+        font-size: 20vw;
+        letter-spacing: .7;
+    }
+
+    .hero-desc-text h3 {
+        font-size: 1.5rem;
+    }
+
+    .hero-desc-text p {
+        font-size: 1rem;
+    }
+}

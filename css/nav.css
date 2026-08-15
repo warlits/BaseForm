@@ -1,0 +1,249 @@
+nav {
+    position: relative;
+    width: 100%;
+    color: var(--nav-text);
+    background-color: var(--primary);
+    padding-inline: 200px;
+}
+
+.nav a,
+.nav li {
+    color: var(--nav-text);
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.nav {
+    height: 70px;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+}
+
+.brand {
+    display: flex;
+    justify-content: flex-start;
+    height: 100%;
+    align-items: center;
+}
+
+.brand p {
+    font-weight: 700;
+    line-height: .9;
+}
+
+.toggle-burger {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+}
+
+.hamburger-menu {
+    height: 50px;
+    width: 50px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 4px;
+    align-items: center;
+}
+
+.hamburger-menu span {
+    display: none;
+    background-color: var(--nav-text);
+}
+
+.menu ul {
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    list-style-type: none;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu li:nth-child(1) {
+    display: none;
+}
+
+.menu svg{
+    display: none;
+}
+
+.cta {
+    display: flex;
+    justify-content: flex-end;
+    height: 100%;
+    align-items: center;
+}
+
+.cta a {
+    border: .9px var(--nav-text) solid;
+    padding: 5px 20px;
+    border-radius: 45px;
+    font-size: .9rem;
+    color: var(--tiles);
+}
+
+.cta span {
+    color: var(--text-highlight);
+}
+
+@media (max-width: 1590px) {
+    nav{
+        padding: 0 90px;
+    }
+}
+
+
+
+@media (max-width: 1000px) {
+    nav {
+        padding: 0 90px;
+    }
+
+    .nav {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .brand p {
+        display: none;
+    }
+
+    .hamburger-menu span {
+        display: block;
+        width: 50%;
+        height: 2.3px;
+    }
+
+    .menu {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 3;
+        min-height: 100dvh;
+        background: var(--hero-widget-darky);
+        padding-block: 50px;
+        padding-inline: 20px;
+        width: 0;
+        opacity: 0;
+        
+        transition:
+        width 0.3s ease,
+        opacity 0.3s ease;
+        ;
+    }
+    
+    .menu li:not(:first-child){
+        width: 100%;
+        display: flex;
+        justify-content: flex-start;
+        gap: 10px;
+        align-items:center;
+    }
+    
+    .menu svg{
+        display: block;
+        color: var(--nav-tile);
+        height: 20px;
+        width: 20px;
+    }
+
+    .menu ul {
+        height: 100%;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+
+    .menu label{
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        font-weight: 800;
+    }
+
+    .menu .close-icon{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 30px;
+        width: 30px;
+    }
+    
+    .close-icon::before, .close-icon::after{
+        content: " ";
+        background: var(--nav-text);
+        width: 2px;
+        height: 20px;
+    }
+
+    .close-icon::before{
+        transform: translateX(-50%) rotate(45deg);
+    }
+    .close-icon::after{
+        transform: translateX(-100%) rotate(-45deg);
+    }
+
+    .menu li:nth-child(1) {
+        width: 100%;
+        display: flex;
+        border-bottom: 1px var(--nav-text) solid;
+        padding-block: 10px;
+        align-items: center;
+    }
+
+    .menu li {
+        font-size: 1.5rem;
+        display: grid;
+        grid-template-columns: 1fr 2fr;
+    }
+
+    .overlay{
+        display: block;
+        position: fixed;
+        inset: 0;
+        z-index: 2;
+
+        /* background: (var(--hero-widget-darker) 0.5); */
+        background-color: rgba(0, 0, 0, 0.5);
+        opacity: 0;
+        visibility: hidden;
+
+        transition: opacity 0.3s ease, visibility .3s ease
+    }
+
+    /* clickables */
+    .menu.open {
+        width: 60%;
+        opacity: 1;
+    }
+
+    .overlay.open {
+        opacity: 1;
+        visibility: visible;
+    }
+
+}
+
+@media (max-width: 900px) {
+    nav{
+        padding: 0 50px;
+    }
+}
+
+@media (max-width: 618px) {
+    nav{
+        padding: 0 20px;
+    }
+}
+
+@media (max-width: 480px) {
+    .menu li{
+        font-size: 1.3rem;
+    }
+}
