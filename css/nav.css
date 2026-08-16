@@ -52,11 +52,10 @@ nav {
     background-color: var(--nav-text);
 }
 
-.menu ul {
+.menu ul{
     height: 100%;
     display: flex;
     flex-direction: row;
-    list-style-type: none;
     justify-content: space-between;
     align-items: center;
 }
@@ -65,7 +64,7 @@ nav {
     display: none;
 }
 
-.menu svg{
+.menu svg {
     display: none;
 }
 
@@ -89,7 +88,7 @@ nav {
 }
 
 @media (max-width: 1590px) {
-    nav{
+    nav {
         padding: 0 90px;
     }
 }
@@ -117,32 +116,34 @@ nav {
     }
 
     .menu {
+        touch-action: none;
         position: fixed;
         top: 0;
         left: 0;
         z-index: 3;
-        min-height: 100dvh;
-        background: var(--hero-widget-darky);
-        padding-block: 50px;
-        padding-inline: 20px;
+        height: 100dvh;
         width: 0;
+        background: var(--hero-widget-darky);
+        padding-block: 20px;
+        padding-inline: 20px;
         opacity: 0;
-        
+        overflow: hidden;
+
         transition:
-        width 0.3s ease,
-        opacity 0.3s ease;
+            width 0.3s ease,
+            opacity 0.3s ease;
         ;
     }
-    
-    .menu li:not(:first-child){
+
+    .menu li:not(:first-child) {
         width: 100%;
         display: flex;
         justify-content: flex-start;
         gap: 10px;
-        align-items:center;
+        align-items: center;
     }
-    
-    .menu svg{
+
+    .menu svg {
         display: block;
         color: var(--nav-tile);
         height: 20px;
@@ -152,58 +153,76 @@ nav {
     .menu ul {
         height: 100%;
         display: flex;
-        justify-content: center;
+        justify-content: flex-start;
         flex-direction: column;
         align-items: flex-start;
         gap: 15px;
     }
 
 
-    .menu label{
+    .menu label {
         width: 100%;
         display: flex;
-        justify-content: space-between;
+        justify-content: flex-end;
         align-items: center;
         font-weight: 800;
     }
 
-    .menu .close-icon{
+    .menu .close-icon {
         display: flex;
         justify-content: center;
         align-items: center;
-        height: 30px;
-        width: 30px;
-    }
-    
-    .close-icon::before, .close-icon::after{
-        content: " ";
-        background: var(--nav-text);
-        width: 2px;
-        height: 20px;
+        height: 50px;
+        width: 50px;
     }
 
-    .close-icon::before{
-        transform: translateX(-50%) rotate(45deg);
-    }
-    .close-icon::after{
-        transform: translateX(-100%) rotate(-45deg);
+    .close-icon svg{
+        height: 100%;
+        width: 100%;
     }
 
     .menu li:nth-child(1) {
         width: 100%;
         display: flex;
-        border-bottom: 1px var(--nav-text) solid;
         padding-block: 10px;
+        flex-direction: row-reverse;
+        justify-content: flex-end;
         align-items: center;
     }
 
-    .menu li {
-        font-size: 1.5rem;
-        display: grid;
-        grid-template-columns: 1fr 2fr;
+    .menu li a{
+        /* font-family: "JetBrains Mono", monospace; */
+        font-weight: 550;
+        width: 100%;
+        font-size: 2.8rem;
+        display: flex;
+        justify-content: flex-start;
+        /* display: grid; */
+        /* grid-template-columns: 1fr 2fr; */
     }
 
-    .overlay{
+    .links{
+        position: absolute;
+        bottom: 15px;
+        right: 20px;
+        width: 100%;
+        height: auto;
+        display: flex;
+        flex-direction: row;
+        justify-content: flex-end;
+        margin-bottom: 20px;
+    }
+
+    .links a {
+        padding-inline: 10px;
+    }
+
+    .links a:not(:last-child){
+        border-right: 2px var(--nav-text) solid;
+    }
+
+    .overlay {
+        touch-action: none;
         display: block;
         position: fixed;
         inset: 0;
@@ -219,7 +238,7 @@ nav {
 
     /* clickables */
     .menu.open {
-        width: 60%;
+        width: 40%;
         opacity: 1;
     }
 
@@ -231,19 +250,30 @@ nav {
 }
 
 @media (max-width: 900px) {
-    nav{
+    nav {
         padding: 0 50px;
+    }
+
+    .menu li a{
+        display: flex;
+    }
+
+    .menu.open{
+        width: 30rem;
     }
 }
 
 @media (max-width: 618px) {
-    nav{
+    nav {
         padding: 0 20px;
     }
 }
 
 @media (max-width: 480px) {
-    .menu li{
-        font-size: 1.3rem;
+    .menu.open{
+        width: 100%;
+    }
+    .menu li a{
+        font-size: 2.5rem;
     }
 }

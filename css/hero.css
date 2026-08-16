@@ -77,7 +77,6 @@
     display: grid;
     place-items: center;
     border-radius: 50px;
-    list-style-type: none;
     font-weight: 450;
     filter: saturate(.9);
 }
@@ -166,14 +165,6 @@
 
 .cta-btns a {
     text-decoration: none;
-}
-
-.blob {
-    position: absolute;
-    right: 0;
-    top: 60px;
-    height: 1100px;
-    width: auto;
 }
 
 

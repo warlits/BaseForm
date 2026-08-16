@@ -1,7 +1,8 @@
 .services {
+    background-color: var(--bg);
     min-height: 100dvh;
     min-width: 100%;
-    padding-inline: 250px;
+    padding-inline: 300px;
     padding-block: 50px;
     display: flex;
     flex-direction: column;
@@ -44,16 +45,15 @@
 .service-tile {
     width: 100%;
     height: auto;
-    padding-block: 10px;
-    /* background-color: var(--tiles); */
 }
 
 .service-header {
     width: 100%;
     height: auto;
-    padding: 30px;
+    padding-block: 30px;
+    padding-inline: 15px;
     display: grid;
-    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-columns: 1fr 4fr 1fr;
     gap: 30px;
     cursor: pointer;
 }
@@ -61,6 +61,9 @@
 .service-tile h2 {
     font-size: 37px;
     text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 .service-tile p,
@@ -70,11 +73,18 @@
     color: var(--text-highlight);
 }
 
-.service-tile span::before {
-    content: "⤵︎";
-    color: var(--text-highlight);
+.service-tile span {
     display: flex;
     justify-content: flex-end;
+}
+
+.service-tile svg {
+    height: 25px;
+    width: 25px;
+
+    transition:
+        transform 0.5s ease,
+        display 0.5s ease
 }
 
 .expanded-content {
@@ -91,11 +101,11 @@
     grid-column: 1/-1;
     display: grid;
     gap: 18px;
-    padding-inline: 15px;
+    /* padding-inline: 15px; */
 }
 
 .img-frame {
-    height: 200px;
+    height: 220px;
     width: auto;
 }
 
@@ -113,20 +123,45 @@
     font-size: 18px;
 }
 
+.content{
+    list-style-type: disc;
+}
+
 .content li {
-    list-style-type: none;
-    display: grid;
+    /* display: flex; */
+    padding-block: 3px;
     font-size: 18px;
+}
+
+.content p strong {
+    color: var(--text-highlight);
+}
+
+.learn-more {
+    text-decoration: none;
+    color: var(--text);
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    justify-content: flex-end;
+    font-size: 1rem;
+    padding-block: 3px;
+    color: var(--text-highlight);
+}
+
+.learn-more svg {
+    height: 25px;
+    width: 25px;
 }
 
 
 .all-services {
     width: 100%;
     height: auto;
-    padding: 5px 10px;
-    text-align: center;
+    padding: 20px 10px;
+    text-align: right;
     text-decoration: none;
-    color: var(--text);
+    color: var(--text-highlight);
     font-weight: 550;
     font-size: 17px;
 }
@@ -136,4 +171,153 @@
 .service-tile input[type="checkbox"]:checked~.expanded-content {
     max-height: 500px;
     opacity: 1;
+}
+
+.service-tile input[type="checkbox"]:checked~.service-header svg {
+    transform: rotate(180deg);
+}
+
+.service-tile input[type="checkbox"]:checked~.service-header svg .vertical {
+    display: none;
+}
+
+
+@media (max-width: 1590px) {
+    .services {
+        padding-inline: 13vw;
+    }
+
+    .service-tile h2 {
+        font-size: 2.2rem;
+    }
+
+    .content p,
+    .content li {
+        text-align: justify;
+    }
+}
+
+@media (max-width: 1140px) {
+    .services {
+        padding-inline: 9vw;
+    }
+
+    .services-intro span {
+        font-size: 1rem;
+    }
+
+    .services-intro h2 {
+        font-size: 4.5vw;
+    }
+
+    .services-intro p {
+        text-align: justify;
+        font-size: 1.2rem;
+    }
+
+    .service-header {
+        gap: 15px;
+        padding-inline: 0;
+    }
+
+    .service-tile h2 {
+        font-size: 3.5vw;
+    }
+}
+
+@media (max-width: 693px) {
+    .services {
+        padding-inline: 7vw;
+    }
+
+    .service-header {
+        padding-block: 10px;
+    }
+
+    .service-list {
+        gap: 10px;
+    }
+
+    .service-tile p {
+        font-size: 1.2rem;
+    }
+
+    .service-header svg {
+        height: 20px;
+        width: 20px;
+    }
+
+    .services-intro h2 {
+        font-size: 5.5vw;
+    }
+
+    .services-intro p {
+        font-size: 1rem;
+    }
+
+    .content p{
+        font-size: 1.2rem;
+    }
+
+    .img-frame {
+        height: 100px;
+    }
+
+    .learn-more {
+        font-size: .8rem;
+    }
+
+    .learn-more svg {
+        height: 20px;
+        width: 20px;
+    }
+
+    .expanded-content:not(:last-child) {
+        padding-bottom: 10px;
+    }
+
+    .all-services {
+        text-align: center;
+        font-size: .8rem;
+    }
+}
+
+@media (max-width: 550px) {
+    .services-intro h2 {
+        font-size: 6vw;
+    }
+
+    .services-intro span {
+        font-size: .8rem;
+    }
+
+    .service-tile h2 {
+        font-size: 4.5vw;
+    }
+
+    .service-header {
+        grid-template-columns: .5fr 4.5fr .5fr;
+    }
+
+    .service-tile p {
+        font-size: 1rem;
+    }
+
+    .content p{
+        font-size: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .content p{
+        font-size: .9rem;
+    }
+
+    .services-intro h2 {
+        font-size: 7.5vw;
+    }
+
+    .services-intro p {
+        font-size: .9rem;
+    }
 }
