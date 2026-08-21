@@ -15,7 +15,7 @@ export function Services() {
 
             <div class="service-list">
                 <div class="service-tile">
-                    <input type="checkbox" hidden id="creation">
+                    <input type="checkbox" hidden id="creation" checked>
                     <label for="creation" class="service-header">
                         <p><strong>[01]</strong></p>
                         <h2>Real Estate Service Creation</h2>
@@ -39,7 +39,12 @@ export function Services() {
                                 We design and build modern websites that bring your brand online, connect with your
                                 audience, and support your goals.
                             </p>
-                        </div>
+                            <div class="bullet-points">
+                                <p><strong>✦ Tailored Design: </strong>Custom-built websites shaped around your brand, audience, and objectives</p>
+                                <p><strong>✦ User-Focused Experience: </strong>Intuitive layouts and journeys that encourage engagement.</p>
+                                <p><strong>✦ Modern Visuals: </strong> Clean, contemporary design grounded in strong usability.</p>
+                            </div>
+                            </div>
                         <a href="#" class="learn-more">
                             Learn More
                             <svg width="52" height="52" viewBox="0 0 52 52" fill="none"
@@ -79,6 +84,11 @@ export function Services() {
                                 We design and build modern, high-performing websites that elevate your brand, support
                                 your goals, and create a lasting impression.
                             </p>
+                            <div class="bullet-points">
+                                <p><strong>✦ Tailored Design: </strong>Custom-built websites shaped around your brand, audience, and objectives</p>
+                                <p><strong>✦ User-Focused Experience: </strong>Intuitive layouts and journeys that encourage engagement.</p>
+                                <p><strong>✦ Modern Visuals: </strong> Clean, contemporary design grounded in strong usability.</p>
+                            </div>
                         </div>
                         <a href="#" class="learn-more">
                             Learn More
@@ -118,6 +128,11 @@ export function Services() {
                                 We design and build modern, high-performing websites that elevate your brand, support
                                 your goals, and create a lasting impression.
                             </p>
+                            <div class="bullet-points">
+                                <p><strong>✦ Tailored Design: </strong>Custom-built websites shaped around your brand, audience, and objectives</p>
+                                <p><strong>✦ User-Focused Experience: </strong>Intuitive layouts and journeys that encourage engagement.</p>
+                                <p><strong>✦ Modern Visuals: </strong> Clean, contemporary design grounded in strong usability.</p>
+                            </div>
                         </div>
                         <a href="#" class="learn-more">
                             Learn More
@@ -157,6 +172,11 @@ export function Services() {
                                 We design and build modern, high-performing websites that elevate your brand, support
                                 your goals, and create a lasting impression.
                             </p>
+                            <div class="bullet-points">
+                                <p><strong>✦ Tailored Design: </strong>Custom-built websites shaped around your brand, audience, and objectives</p>
+                                <p><strong>✦ User-Focused Experience: </strong>Intuitive layouts and journeys that encourage engagement.</p>
+                                <p><strong>✦ Modern Visuals: </strong> Clean, contemporary design grounded in strong usability.</p>
+                            </div>
                         </div>
                         <a href="#" class="learn-more">
                             Learn More
